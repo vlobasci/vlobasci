@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi! I'm new here.
 
-<!--
-**vlobasci/vlobasci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I'm currently attending Arizona State University's GIT program
 
-Here are some ideas to get you started:
+### The Basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is my first time taking a coding class. I haven't yet chosen a program focus, but right now I'm leaning toward motion design.
+I have a background in graphic design and some front-end web design.
+I am an expert-level user in Illustrator and Photoshop, have some experience with Figma, I've built a few sites in Wordpress, and I'm still trying to figure out what I want to do with my career!
+
+### Hobbies
+
+📕 Reading
+🥾 Hiking
+🎮 Video Games
+🎲 Board Games
+
+
+### Stats
+
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dcroci&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
